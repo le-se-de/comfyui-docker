@@ -1,0 +1,61 @@
+############################
+# OS / Editor
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+
+############################
+# Python
+############################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+############################
+# ComfyUI runtime outputs
+############################
+output/
+temp/
+logs/
+cache/
+
+############################
+# Models (용량 큼 / 재다운로드 대상)
+############################
+models/checkpoints/
+models/vae/
+models/vae_approx/
+models/controlnet/
+models/loras/
+models/embeddings/
+models/upscale_models/
+models/clip/
+models/sam/
+models/insightface/
+
+############################
+# Stable Diffusion / Torch cache
+############################
+.cache/
+torch_cache/
+xformers/
+
+############################
+# Custom nodes (git submodule 아니면 제외)
+############################
+#custom_nodes/**/__pycache__/
+#custom_nodes/**/.git/
+#custom_nodes/**/.gitignore
+
+############################
+# Docker
+############################
+*.tar
+docker-data/

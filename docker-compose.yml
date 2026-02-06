@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  comfyui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: comfyui
+    ports:
+      - "8188:8188"
+    volumes:
+      # 모델 파일 영구 저장
+      - ./models:/app/ComfyUI/models
+      # 입력/출력 파일
+      - ./input:/app/ComfyUI/input
+      - ./output:/app/ComfyUI/output
+      # 커스텀 노드
+      - ./custom_nodes:/app/ComfyUI/custom_nodes
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped
+    shm_size: '8gb'  # 공유 메모리 크기 (대용량 모델 처리 시 필요)

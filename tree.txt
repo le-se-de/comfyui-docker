@@ -1,0 +1,1520 @@
+폴더 PATH의 목록입니다.
+볼륨 일련 번호는 D872-AE8E입니다.
+C:.
+│  docker-compose.yml
+│  Dockerfile
+│  PROJECT_STRUCTURE.md
+│  requirements.txt
+│  setup.bat
+│  SETUP_GUIDE.md
+│  tree.txt
+│  
+├─custom_nodes
+│  ├─ComfyUI-Impact-Pack
+│  │  │  .gitignore
+│  │  │  .gitmodules
+│  │  │  install.py
+│  │  │  latent.png
+│  │  │  LICENSE.txt
+│  │  │  node_list.json
+│  │  │  pyproject.toml
+│  │  │  README.md
+│  │  │  requirements.txt
+│  │  │  ruff.toml
+│  │  │  __init__.py
+│  │  │  
+│  │  ├─.github
+│  │  │  └─workflows
+│  │  │          publish.yml
+│  │  │          
+│  │  ├─custom_wildcards
+│  │  │      put_wildcards_here
+│  │  │      
+│  │  ├─docs
+│  │  │  └─wildcards
+│  │  │          README.md
+│  │  │          SUMMARY.md
+│  │  │          WILDCARD_SYSTEM_DESIGN.md
+│  │  │          WILDCARD_SYSTEM_PRD.md
+│  │  │          WILDCARD_TESTING_GUIDE.md
+│  │  │          
+│  │  ├─example_workflows
+│  │  │      1-FaceDetailer.jpg
+│  │  │      1-FaceDetailer.json
+│  │  │      2-MaskDetailer.jpg
+│  │  │      2-MaskDetailer.json
+│  │  │      3-SEGSDetailer.jpg
+│  │  │      3-SEGSDetailer.json
+│  │  │      4-MakeTileSEGS-Upscale.jpg
+│  │  │      4-MakeTileSEGS-Upscale.json
+│  │  │      5-PreviewDetailerHookProvider.jpg
+│  │  │      5-PreviewDetailerHookProvider.json
+│  │  │      5-prompt-per-tile.jpg
+│  │  │      5-prompt-per-tile.json
+│  │  │      6-DetailerWildcard.jpg
+│  │  │      6-DetailerWildcard.json
+│  │  │      
+│  │  ├─js
+│  │  │      common.js
+│  │  │      impact-image-util.js
+│  │  │      impact-pack.js
+│  │  │      impact-sam-editor.js
+│  │  │      impact-segs-picker.js
+│  │  │      mask-rect-area-advanced.js
+│  │  │      mask-rect-area.js
+│  │  │      
+│  │  ├─locales
+│  │  │  └─ko
+│  │  │          nodeDefs.json
+│  │  │          
+│  │  ├─modules
+│  │  │  ├─impact
+│  │  │  │  │  additional_dependencies.py
+│  │  │  │  │  animatediff_nodes.py
+│  │  │  │  │  bridge_nodes.py
+│  │  │  │  │  config.py
+│  │  │  │  │  core.py
+│  │  │  │  │  defs.py
+│  │  │  │  │  detectors.py
+│  │  │  │  │  hf_nodes.py
+│  │  │  │  │  hooks.py
+│  │  │  │  │  hook_nodes.py
+│  │  │  │  │  impact_onnx.py
+│  │  │  │  │  impact_pack.py
+│  │  │  │  │  impact_sampling.py
+│  │  │  │  │  impact_server.py
+│  │  │  │  │  logics.py
+│  │  │  │  │  pipe.py
+│  │  │  │  │  segs_nodes.py
+│  │  │  │  │  segs_upscaler.py
+│  │  │  │  │  special_samplers.py
+│  │  │  │  │  utils.py
+│  │  │  │  │  util_nodes.py
+│  │  │  │  │  wildcards.py
+│  │  │  │  │  
+│  │  │  │  └─__pycache__
+│  │  │  │          animatediff_nodes.cpython-310.pyc
+│  │  │  │          bridge_nodes.cpython-310.pyc
+│  │  │  │          config.cpython-310.pyc
+│  │  │  │          core.cpython-310.pyc
+│  │  │  │          defs.cpython-310.pyc
+│  │  │  │          detectors.cpython-310.pyc
+│  │  │  │          hf_nodes.cpython-310.pyc
+│  │  │  │          hooks.cpython-310.pyc
+│  │  │  │          hook_nodes.cpython-310.pyc
+│  │  │  │          impact_pack.cpython-310.pyc
+│  │  │  │          impact_sampling.cpython-310.pyc
+│  │  │  │          impact_server.cpython-310.pyc
+│  │  │  │          logics.cpython-310.pyc
+│  │  │  │          pipe.cpython-310.pyc
+│  │  │  │          segs_nodes.cpython-310.pyc
+│  │  │  │          segs_upscaler.cpython-310.pyc
+│  │  │  │          special_samplers.cpython-310.pyc
+│  │  │  │          utils.cpython-310.pyc
+│  │  │  │          util_nodes.cpython-310.pyc
+│  │  │  │          wildcards.cpython-310.pyc
+│  │  │  │          
+│  │  │  └─thirdparty
+│  │  │      │  noise_nodes.py
+│  │  │      │  
+│  │  │      └─__pycache__
+│  │  │              noise_nodes.cpython-310.pyc
+│  │  │              
+│  │  ├─notebook
+│  │  │      comfyui_colab_impact_pack.ipynb
+│  │  │      
+│  │  ├─tests
+│  │  │  │  README.md
+│  │  │  │  restart_test_server.sh
+│  │  │  │  RUN_ALL_TESTS.md
+│  │  │  │  test_config_quotes.sh
+│  │  │  │  test_deep_nesting.sh
+│  │  │  │  test_dynamic_prompts_full.sh
+│  │  │  │  test_edge_cases.sh
+│  │  │  │  test_encoding.sh
+│  │  │  │  test_error_handling.sh
+│  │  │  │  test_ondemand_loading.sh
+│  │  │  │  
+│  │  │  ├─wildcards
+│  │  │  │  │  find_deep_transitive.py
+│  │  │  │  │  find_transitive_wildcards.sh
+│  │  │  │  │  README.md
+│  │  │  │  │  run_quick_test.sh
+│  │  │  │  │  test_lazy_load_api.sh
+│  │  │  │  │  test_lazy_load_verification.py
+│  │  │  │  │  test_progressive_loading.py
+│  │  │  │  │  test_progressive_ondemand.sh
+│  │  │  │  │  test_sequential_loading.sh
+│  │  │  │  │  test_versatile_prompts.sh
+│  │  │  │  │  test_wildcard_consistency.sh
+│  │  │  │  │  test_wildcard_final.py
+│  │  │  │  │  test_wildcard_lazy_loading.py
+│  │  │  │  │  verify_ondemand_mode.sh
+│  │  │  │  │  
+│  │  │  │  └─samples
+│  │  │  │          README.md
+│  │  │  │          
+│  │  │  └─workflows
+│  │  │          advanced-sampler.json
+│  │  │          detailer-pipe-test-sdxl.json
+│  │  │          detailer-pipe-test.json
+│  │  │          impactwildcardprocessor_separate_tests.json
+│  │  │          impactwildcardprocessor_yaml_tests.json
+│  │  │          loop-test.json
+│  │  │          masks.json
+│  │  │          regional_prompt.json
+│  │  │          
+│  │  ├─troubleshooting
+│  │  │      black1.png
+│  │  │      black2.png
+│  │  │      TROUBLESHOOTING.md
+│  │  │      
+│  │  ├─wildcards
+│  │  │  │  put_wildcards_here
+│  │  │  │  
+│  │  │  └─samples
+│  │  │          flower.txt
+│  │  │          jewel.txt
+│  │  │          
+│  │  └─__pycache__
+│  │          __init__.cpython-310.pyc
+│  │          
+│  └─ComfyUI_Custom_Nodes_AlekPet
+│      │  .gitignore
+│      │  LICENSE
+│      │  pyproject.toml
+│      │  README.md
+│      │  __init__.py
+│      │  
+│      ├─.github
+│      │  └─workflows
+│      │          publish.yml
+│      │          
+│      ├─ArgosTranslateNode
+│      │  │  argos_translate_node.py
+│      │  │  image_argos_translate_nodes.jpg
+│      │  │  README.md
+│      │  │  requirements.txt
+│      │  │  
+│      │  ├─js
+│      │  │      argos_tranlsate_node.js
+│      │  │      
+│      │  └─__pycache__
+│      │          argos_translate_node.cpython-310.pyc
+│      │          
+│      ├─ChatGLMNode
+│      │  │  .gitignore
+│      │  │  chatglm_node.py
+│      │  │  config.json
+│      │  │  config.json.example
+│      │  │  image_ChatGLM_translate_node.jpg
+│      │  │  README.md
+│      │  │  
+│      │  └─__pycache__
+│      │          chatglm_node.cpython-310.pyc
+│      │          
+│      ├─DeepTranslatorNode
+│      │  │  config.json
+│      │  │  config.json.example
+│      │  │  deep_translator_node.py
+│      │  │  detect_languages_list.json
+│      │  │  image_DeepTranslator_Node.jpg
+│      │  │  README.md
+│      │  │  requirements.txt
+│      │  │  
+│      │  ├─js
+│      │  │      deep_translator_node.js
+│      │  │      
+│      │  └─__pycache__
+│      │          deep_translator_node.cpython-310.pyc
+│      │          
+│      ├─ExtrasNode
+│      │  │  extras_node.py
+│      │  │  extras_node_image.jpg
+│      │  │  extras_node_preview_img_vid_audio_combo.gif
+│      │  │  extras_node_settings_image.jpg
+│      │  │  README.md
+│      │  │  
+│      │  ├─css
+│      │  │      extras_node_speech_recognition_style.css
+│      │  │      extras_node_styles.css
+│      │  │      
+│      │  ├─js
+│      │  │      extras_node.js
+│      │  │      extras_preview_image_size.js
+│      │  │      extras_preview_media.js
+│      │  │      extras_speech_and_recognition.js
+│      │  │      utils.js
+│      │  │      
+│      │  ├─lib
+│      │  │      extras_node_widgets.js
+│      │  │      extras_speech_and_recognation_dialog.js
+│      │  │      extras_speech_and_recognation_widget.js
+│      │  │      
+│      │  └─__pycache__
+│      │          extras_node.cpython-310.pyc
+│      │          
+│      ├─GoogleTranslateNode
+│      │  │  google_translate_node.py
+│      │  │  image_Google_Translate_Node.jpg
+│      │  │  README.md
+│      │  │  requirements.txt
+│      │  │  
+│      │  ├─js
+│      │  │      google_translate_node.js
+│      │  │      
+│      │  └─__pycache__
+│      │          google_translate_node.cpython-310.pyc
+│      │          
+│      ├─IDENode
+│      │  │  AI_Translate_OPUS-MT_IDENode_workflow.png
+│      │  │  ide_node.py
+│      │  │  ide_node_image.png
+│      │  │  image_idenode_translate_ai.jpg
+│      │  │  image_idenode_translate_ai_simple.jpg
+│      │  │  README.md
+│      │  │  
+│      │  ├─example_workflows
+│      │  │      ai_translate_opus-mt_idenode_workflow.json
+│      │  │      
+│      │  ├─js
+│      │  │      ide_node.js
+│      │  │      
+│      │  ├─lib
+│      │  │  └─ace-builds
+│      │  │      └─src-min-noconflict
+│      │  │          │  ace.js
+│      │  │          │  ext-beautify.js
+│      │  │          │  ext-code_lens.js
+│      │  │          │  ext-command_bar.js
+│      │  │          │  ext-elastic_tabstops_lite.js
+│      │  │          │  ext-emmet.js
+│      │  │          │  ext-error_marker.js
+│      │  │          │  ext-hardwrap.js
+│      │  │          │  ext-inline_autocomplete.js
+│      │  │          │  ext-keybinding_menu.js
+│      │  │          │  ext-language_tools.js
+│      │  │          │  ext-linking.js
+│      │  │          │  ext-modelist.js
+│      │  │          │  ext-options.js
+│      │  │          │  ext-prompt.js
+│      │  │          │  ext-rtl.js
+│      │  │          │  ext-searchbox.js
+│      │  │          │  ext-settings_menu.js
+│      │  │          │  ext-simple_tokenizer.js
+│      │  │          │  ext-spellcheck.js
+│      │  │          │  ext-split.js
+│      │  │          │  ext-static_highlight.js
+│      │  │          │  ext-statusbar.js
+│      │  │          │  ext-textarea.js
+│      │  │          │  ext-themelist.js
+│      │  │          │  ext-whitespace.js
+│      │  │          │  keybinding-emacs.js
+│      │  │          │  keybinding-sublime.js
+│      │  │          │  keybinding-vim.js
+│      │  │          │  keybinding-vscode.js
+│      │  │          │  mode-javascript.js
+│      │  │          │  mode-python.js
+│      │  │          │  theme-ambiance.js
+│      │  │          │  theme-chaos.js
+│      │  │          │  theme-chrome.js
+│      │  │          │  theme-cloud9_day.js
+│      │  │          │  theme-cloud9_night.js
+│      │  │          │  theme-cloud9_night_low_color.js
+│      │  │          │  theme-clouds.js
+│      │  │          │  theme-clouds_midnight.js
+│      │  │          │  theme-cloud_editor.js
+│      │  │          │  theme-cloud_editor_dark.js
+│      │  │          │  theme-cobalt.js
+│      │  │          │  theme-crimson_editor.js
+│      │  │          │  theme-dawn.js
+│      │  │          │  theme-dracula.js
+│      │  │          │  theme-dreamweaver.js
+│      │  │          │  theme-eclipse.js
+│      │  │          │  theme-github.js
+│      │  │          │  theme-github_dark.js
+│      │  │          │  theme-github_light_default.js
+│      │  │          │  theme-gob.js
+│      │  │          │  theme-gruvbox.js
+│      │  │          │  theme-gruvbox_dark_hard.js
+│      │  │          │  theme-gruvbox_light_hard.js
+│      │  │          │  theme-idle_fingers.js
+│      │  │          │  theme-iplastic.js
+│      │  │          │  theme-katzenmilch.js
+│      │  │          │  theme-kr_theme.js
+│      │  │          │  theme-kuroir.js
+│      │  │          │  theme-merbivore.js
+│      │  │          │  theme-merbivore_soft.js
+│      │  │          │  theme-monokai.js
+│      │  │          │  theme-mono_industrial.js
+│      │  │          │  theme-nord_dark.js
+│      │  │          │  theme-one_dark.js
+│      │  │          │  theme-pastel_on_dark.js
+│      │  │          │  theme-solarized_dark.js
+│      │  │          │  theme-solarized_light.js
+│      │  │          │  theme-sqlserver.js
+│      │  │          │  theme-terminal.js
+│      │  │          │  theme-textmate.js
+│      │  │          │  theme-tomorrow.js
+│      │  │          │  theme-tomorrow_night.js
+│      │  │          │  theme-tomorrow_night_blue.js
+│      │  │          │  theme-tomorrow_night_bright.js
+│      │  │          │  theme-tomorrow_night_eighties.js
+│      │  │          │  theme-twilight.js
+│      │  │          │  theme-vibrant_ink.js
+│      │  │          │  theme-xcode.js
+│      │  │          │  worker-javascript.js
+│      │  │          │  
+│      │  │          └─snippets
+│      │  │                  javascript.js
+│      │  │                  python.js
+│      │  │                  
+│      │  └─__pycache__
+│      │          ide_node.cpython-310.pyc
+│      │          
+│      ├─PainterNode
+│      │  │  .gitignore
+│      │  │  mypaintBrush.jpg
+│      │  │  painter_node.py
+│      │  │  painter_node_example.jpg
+│      │  │  pipingImage.jpg
+│      │  │  README.md
+│      │  │  symmetryBrush.jpg
+│      │  │  
+│      │  ├─assets
+│      │  │  ├─brushes
+│      │  │  │  │  b000.myb.json
+│      │  │  │  │  b000_prev.png
+│      │  │  │  │  brush.myb.json
+│      │  │  │  │  brush_prev.png
+│      │  │  │  │  calligraphy.myb.json
+│      │  │  │  │  calligraphy_prev.png
+│      │  │  │  │  charcoal.myb.json
+│      │  │  │  │  charcoal_prev.png
+│      │  │  │  │  coarse_bulk_1.myb.json
+│      │  │  │  │  coarse_bulk_1_prev.png
+│      │  │  │  │  eraser.myb.json
+│      │  │  │  │  Eraser_prev.png
+│      │  │  │  │  fur.myb.json
+│      │  │  │  │  fur_prev.png
+│      │  │  │  │  glow.myb.json
+│      │  │  │  │  glow_prev.png
+│      │  │  │  │  impressionism.myb.json
+│      │  │  │  │  impressionism_prev.png
+│      │  │  │  │  leaves.myb.json
+│      │  │  │  │  leaves_prev.png
+│      │  │  │  │  maobi.myb.json
+│      │  │  │  │  maobi_prev.png
+│      │  │  │  │  pen.myb.json
+│      │  │  │  │  pencil.myb.json
+│      │  │  │  │  pencil_prev.png
+│      │  │  │  │  pen_prev.png
+│      │  │  │  │  sewing.myb.json
+│      │  │  │  │  sewing_prev.png
+│      │  │  │  │  short_grass.myb.json
+│      │  │  │  │  short_grass_prev.png
+│      │  │  │  │  texture_03.myb.json
+│      │  │  │  │  texture_03_prev.png
+│      │  │  │  │  texture_06.myb.json
+│      │  │  │  │  texture_06_prev.png
+│      │  │  │  │  watercolor.myb.json
+│      │  │  │  │  watercolor_prev.png
+│      │  │  │  │  
+│      │  │  │  ├─classic
+│      │  │  │  │      blend+paint.myb.json
+│      │  │  │  │      blend+paint_prev.png
+│      │  │  │  │      blending_knife.myb.json
+│      │  │  │  │      blending_knife_prev.png
+│      │  │  │  │      blur.myb.json
+│      │  │  │  │      blur_prev.png
+│      │  │  │  │      brush.myb.json
+│      │  │  │  │      brush_prev.png
+│      │  │  │  │      bulk.myb.json
+│      │  │  │  │      bulk_prev.png
+│      │  │  │  │      calligraphy.myb.json
+│      │  │  │  │      calligraphy_prev.png
+│      │  │  │  │      charcoal.myb.json
+│      │  │  │  │      charcoal_prev.png
+│      │  │  │  │      coarse_bulk_1.myb.json
+│      │  │  │  │      coarse_bulk_1_prev.png
+│      │  │  │  │      coarse_bulk_2.myb.json
+│      │  │  │  │      coarse_bulk_2_prev.png
+│      │  │  │  │      coarse_bulk_3.myb.json
+│      │  │  │  │      coarse_bulk_3_prev.png
+│      │  │  │  │      dry_brush.myb.json
+│      │  │  │  │      dry_brush_prev.png
+│      │  │  │  │      impressionism.myb.json
+│      │  │  │  │      impressionism_prev.png
+│      │  │  │  │      imp_blending.myb.json
+│      │  │  │  │      imp_blending_prev.png
+│      │  │  │  │      imp_details.myb.json
+│      │  │  │  │      imp_details_prev.png
+│      │  │  │  │      ink_blot.myb.json
+│      │  │  │  │      ink_blot_prev.png
+│      │  │  │  │      ink_eraser.myb.json
+│      │  │  │  │      ink_eraser_prev.png
+│      │  │  │  │      kabura.myb.json
+│      │  │  │  │      kabura_prev.png
+│      │  │  │  │      knife.myb.json
+│      │  │  │  │      knife_prev.png
+│      │  │  │  │      long_grass.myb.json
+│      │  │  │  │      long_grass_prev.png
+│      │  │  │  │      marker_fat.myb.json
+│      │  │  │  │      marker_fat_prev.png
+│      │  │  │  │      marker_small.myb.json
+│      │  │  │  │      marker_small_prev.png
+│      │  │  │  │      modelling.myb.json
+│      │  │  │  │      modelling2.myb.json
+│      │  │  │  │      modelling2_prev.png
+│      │  │  │  │      modelling_prev.png
+│      │  │  │  │      pen.myb.json
+│      │  │  │  │      pencil.myb.json
+│      │  │  │  │      pencil_prev.png
+│      │  │  │  │      pen_prev.png
+│      │  │  │  │      pointy_ink.myb.json
+│      │  │  │  │      pointy_ink_prev.png
+│      │  │  │  │      puantilism.myb.json
+│      │  │  │  │      puantilism2.myb.json
+│      │  │  │  │      puantilism2_prev.png
+│      │  │  │  │      puantilism_prev.png
+│      │  │  │  │      rounded.myb.json
+│      │  │  │  │      rounded_prev.png
+│      │  │  │  │      short_grass.myb.json
+│      │  │  │  │      short_grass_prev.png
+│      │  │  │  │      slow_ink.myb.json
+│      │  │  │  │      slow_ink_prev.png
+│      │  │  │  │      smudge+paint.myb.json
+│      │  │  │  │      smudge+paint_prev.png
+│      │  │  │  │      smudge.myb.json
+│      │  │  │  │      smudge_prev.png
+│      │  │  │  │      textured_ink.myb.json
+│      │  │  │  │      textured_ink_prev.png
+│      │  │  │  │      wet_knife.myb.json
+│      │  │  │  │      wet_knife_prev.png
+│      │  │  │  │      
+│      │  │  │  ├─C_D
+│      │  │  │  │      04_pen.myb.json
+│      │  │  │  │      04_pen_prev.png
+│      │  │  │  │      08_pen.myb.json
+│      │  │  │  │      08_pen_prev.png
+│      │  │  │  │      Big_BG.myb.json
+│      │  │  │  │      Big_BG_prev.png
+│      │  │  │  │      Blender_Marker.myb.json
+│      │  │  │  │      Blender_Marker_prev.png
+│      │  │  │  │      Dark_Marker.myb.json
+│      │  │  │  │      Dark_Marker_prev.png
+│      │  │  │  │      Draw_1.myb.json
+│      │  │  │  │      Draw_1_prev.png
+│      │  │  │  │      Draw_2.myb.json
+│      │  │  │  │      Draw_2_prev.png
+│      │  │  │  │      Eraser.myb.json
+│      │  │  │  │      Eraser_prev.png
+│      │  │  │  │      InkBrush_and_eraser.myb.json
+│      │  │  │  │      InkBrush_and_eraser_prev.png
+│      │  │  │  │      Light_Marker.myb.json
+│      │  │  │  │      Light_Marker_prev.png
+│      │  │  │  │      Medium_Marker.myb.json
+│      │  │  │  │      Medium_Marker_prev.png
+│      │  │  │  │      Penbrush.myb.json
+│      │  │  │  │      Penbrush_prev.png
+│      │  │  │  │      Permanent_Black.myb.json
+│      │  │  │  │      Permanent_Black_prev.png
+│      │  │  │  │      Text_Marker.myb.json
+│      │  │  │  │      Text_Marker_prev.png
+│      │  │  │  │      Wide_Big.myb.json
+│      │  │  │  │      Wide_Big_prev.png
+│      │  │  │  │      Wide_small.myb.json
+│      │  │  │  │      Wide_small_prev.png
+│      │  │  │  │      
+│      │  │  │  ├─deevad4
+│      │  │  │  │      2B.myb.json
+│      │  │  │  │      2B_prev.png
+│      │  │  │  │      4H.myb.json
+│      │  │  │  │      4H_prev.png
+│      │  │  │  │      airbrush.myb.json
+│      │  │  │  │      airbrush2.myb.json
+│      │  │  │  │      airbrush2_prev.png
+│      │  │  │  │      airbrush_prev.png
+│      │  │  │  │      artpen.myb.json
+│      │  │  │  │      artpen_prev.png
+│      │  │  │  │      ballpen.myb.json
+│      │  │  │  │      ballpen_prev.png
+│      │  │  │  │      blending.myb.json
+│      │  │  │  │      blending2.myb.json
+│      │  │  │  │      blending2_prev.png
+│      │  │  │  │      blending3.myb.json
+│      │  │  │  │      blending3_prev.png
+│      │  │  │  │      blending_prev.png
+│      │  │  │  │      brush.myb.json
+│      │  │  │  │      brush_prev.png
+│      │  │  │  │      chalk.myb.json
+│      │  │  │  │      chalk_prev.png
+│      │  │  │  │      charcoal.myb.json
+│      │  │  │  │      charcoal_prev.png
+│      │  │  │  │      detail1.myb.json
+│      │  │  │  │      detail1_prev.png
+│      │  │  │  │      detail2.myb.json
+│      │  │  │  │      detail2_prev.png
+│      │  │  │  │      detail3.myb.json
+│      │  │  │  │      detail3_prev.png
+│      │  │  │  │      detail4.myb.json
+│      │  │  │  │      detail4_prev.png
+│      │  │  │  │      digital.myb.json
+│      │  │  │  │      digital_prev.png
+│      │  │  │  │      fill.myb.json
+│      │  │  │  │      fill_prev.png
+│      │  │  │  │      flat.myb.json
+│      │  │  │  │      flat_prev.png
+│      │  │  │  │      gpen.myb.json
+│      │  │  │  │      gpen_prev.png
+│      │  │  │  │      hard.myb.json
+│      │  │  │  │      hard_prev.png
+│      │  │  │  │      kneaded.myb.json
+│      │  │  │  │      kneaded2.myb.json
+│      │  │  │  │      kneaded2_prev.png
+│      │  │  │  │      kneaded_prev.png
+│      │  │  │  │      knife.myb.json
+│      │  │  │  │      knife2.myb.json
+│      │  │  │  │      knife2_prev.png
+│      │  │  │  │      knife_prev.png
+│      │  │  │  │      liner.myb.json
+│      │  │  │  │      liner_prev.png
+│      │  │  │  │      marker.myb.json
+│      │  │  │  │      marker_prev.png
+│      │  │  │  │      mixbrush.myb.json
+│      │  │  │  │      mixbrush_prev.png
+│      │  │  │  │      mop.myb.json
+│      │  │  │  │      mop_prev.png
+│      │  │  │  │      pastel.myb.json
+│      │  │  │  │      pastel_prev.png
+│      │  │  │  │      pen.myb.json
+│      │  │  │  │      pen_prev.png
+│      │  │  │  │      rigger.myb.json
+│      │  │  │  │      rigger2.myb.json
+│      │  │  │  │      rigger2_prev.png
+│      │  │  │  │      rigger_prev.png
+│      │  │  │  │      sketch.myb.json
+│      │  │  │  │      sketch_prev.png
+│      │  │  │  │      sponge.myb.json
+│      │  │  │  │      sponge_prev.png
+│      │  │  │  │      spray.myb.json
+│      │  │  │  │      spray2.myb.json
+│      │  │  │  │      spray2_prev.png
+│      │  │  │  │      spray3.myb.json
+│      │  │  │  │      spray3_prev.png
+│      │  │  │  │      spray_prev.png
+│      │  │  │  │      stick.myb.json
+│      │  │  │  │      stick_prev.png
+│      │  │  │  │      technical.myb.json
+│      │  │  │  │      technical_prev.png
+│      │  │  │  │      water1.myb.json
+│      │  │  │  │      water1_prev.png
+│      │  │  │  │      water2.myb.json
+│      │  │  │  │      water2_prev.png
+│      │  │  │  │      water3.myb.json
+│      │  │  │  │      water3_prev.png
+│      │  │  │  │      
+│      │  │  │  ├─experimental
+│      │  │  │  │      1pixel.myb.json
+│      │  │  │  │      1pixel_prev.png
+│      │  │  │  │      basic.myb.json
+│      │  │  │  │      basic_prev.png
+│      │  │  │  │      bubble.myb.json
+│      │  │  │  │      bubble_prev.png
+│      │  │  │  │      DNA_brush.myb.json
+│      │  │  │  │      DNA_brush_prev.png
+│      │  │  │  │      fur.myb.json
+│      │  │  │  │      fur_prev.png
+│      │  │  │  │      glow.myb.json
+│      │  │  │  │      glow_prev.png
+│      │  │  │  │      hard_blot.myb.json
+│      │  │  │  │      hard_blot_prev.png
+│      │  │  │  │      hard_sting.myb.json
+│      │  │  │  │      hard_sting_prev.png
+│      │  │  │  │      irregular_ink.myb.json
+│      │  │  │  │      irregular_ink_prev.png
+│      │  │  │  │      leaves.myb.json
+│      │  │  │  │      leaves_prev.png
+│      │  │  │  │      particules_3.myb.json
+│      │  │  │  │      particules_3_prev.png
+│      │  │  │  │      particules_eraser.myb.json
+│      │  │  │  │      particules_eraser_prev.png
+│      │  │  │  │      pick_and_drag.myb.json
+│      │  │  │  │      pick_and_drag_prev.png
+│      │  │  │  │      pixelblocking.myb.json
+│      │  │  │  │      pixelblocking_prev.png
+│      │  │  │  │      pixel_hardink.myb.json
+│      │  │  │  │      pixel_hardink_prev.png
+│      │  │  │  │      sewing.myb.json
+│      │  │  │  │      sewing_prev.png
+│      │  │  │  │      small_blot.myb.json
+│      │  │  │  │      small_blot_prev.png
+│      │  │  │  │      soft.myb.json
+│      │  │  │  │      soft_irregular.myb.json
+│      │  │  │  │      soft_irregular_prev.png
+│      │  │  │  │      soft_prev.png
+│      │  │  │  │      spaced-blot.myb.json
+│      │  │  │  │      spaced-blot_prev.png
+│      │  │  │  │      speed_blot.myb.json
+│      │  │  │  │      speed_blot_prev.png
+│      │  │  │  │      subtle_pencil.myb.json
+│      │  │  │  │      subtle_pencil_prev.png
+│      │  │  │  │      track.myb.json
+│      │  │  │  │      track_prev.png
+│      │  │  │  │      
+│      │  │  │  ├─kaerhon_v1
+│      │  │  │  │      airbruch_press_a.myb.json
+│      │  │  │  │      airbruch_press_a_prev.png
+│      │  │  │  │      Airbrush_a.myb.json
+│      │  │  │  │      Airbrush_a_prev.png
+│      │  │  │  │      airsmudgeultimate_sk.myb.json
+│      │  │  │  │      airsmudgeultimate_sk_prev.png
+│      │  │  │  │      airsmudge_a.myb.json
+│      │  │  │  │      airsmudge_a_prev.png
+│      │  │  │  │      classicroundblock_static_c.myb.json
+│      │  │  │  │      classicroundblock_static_c_prev.png
+│      │  │  │  │      classic_sk.myb.json
+│      │  │  │  │      classic_sk_prev.png
+│      │  │  │  │      Dirty_Transparent_sk.myb.json
+│      │  │  │  │      Dirty_Transparent_sk_prev.png
+│      │  │  │  │      extreme_round_l.myb.json
+│      │  │  │  │      extreme_round_l_prev.png
+│      │  │  │  │      fill_c.myb.json
+│      │  │  │  │      fill_c_prev.png
+│      │  │  │  │      flat_bar_l.myb.json
+│      │  │  │  │      flat_bar_l_prev.png
+│      │  │  │  │      ink-slowline_s.myb.json
+│      │  │  │  │      ink-slowline_s_prev.png
+│      │  │  │  │      inkster_l.myb.json
+│      │  │  │  │      inkster_l_prev.png
+│      │  │  │  │      ink_slow_s.myb.json
+│      │  │  │  │      ink_slow_s_prev.png
+│      │  │  │  │      paint_barrr_sm.myb.json
+│      │  │  │  │      paint_barrr_sm_prev.png
+│      │  │  │  │      paint_radius_2_sm.myb.json
+│      │  │  │  │      paint_radius_2_sm_prev.png
+│      │  │  │  │      paint_sm.myb.json
+│      │  │  │  │      paint_sm_prev.png
+│      │  │  │  │      Sketcher2_sk.myb.json
+│      │  │  │  │      Sketcher2_sk_prev.png
+│      │  │  │  │      Smear_sm.myb.json
+│      │  │  │  │      Smear_sm_prev.png
+│      │  │  │  │      smudge_ink(0.7)_sm.myb.json
+│      │  │  │  │      smudge_ink(0.7)_sm_prev.png
+│      │  │  │  │      wet_paint_sm.myb.json
+│      │  │  │  │      wet_paint_sm_prev.png
+│      │  │  │  │      
+│      │  │  │  ├─ramon
+│      │  │  │  │      100%_Opaque.myb.json
+│      │  │  │  │      100%_Opaque_prev.png
+│      │  │  │  │      2B_pencil.myb.json
+│      │  │  │  │      2B_pencil_prev.png
+│      │  │  │  │      B-pencil.myb.json
+│      │  │  │  │      B-pencil_prev.png
+│      │  │  │  │      Beamlight.myb.json
+│      │  │  │  │      Beamlight_prev.png
+│      │  │  │  │      BigAirbrush.myb.json
+│      │  │  │  │      BigAirbrush_prev.png
+│      │  │  │  │      Blur_Fast.myb.json
+│      │  │  │  │      Blur_Fast_prev.png
+│      │  │  │  │      Classic_Paint.myb.json
+│      │  │  │  │      Classic_Paint_prev.png
+│      │  │  │  │      Clouds.myb.json
+│      │  │  │  │      Clouds_prev.png
+│      │  │  │  │      Delayed_.myb.json
+│      │  │  │  │      Delayed__prev.png
+│      │  │  │  │      Dirty_Noise.myb.json
+│      │  │  │  │      Dirty_Noise_prev.png
+│      │  │  │  │      Glow_Airbrush.myb.json
+│      │  │  │  │      Glow_Airbrush_prev.png
+│      │  │  │  │      Grain.myb.json
+│      │  │  │  │      Grain_prev.png
+│      │  │  │  │      Hard_Eraser.myb.json
+│      │  │  │  │      Hard_Eraser_prev.png
+│      │  │  │  │      Knife.myb.json
+│      │  │  │  │      Knife_prev.png
+│      │  │  │  │      Marker.myb.json
+│      │  │  │  │      Marker_prev.png
+│      │  │  │  │      P.myb.json
+│      │  │  │  │      P._Shade.myb.json
+│      │  │  │  │      P._Shade_prev.png
+│      │  │  │  │      Pastel_1.myb.json
+│      │  │  │  │      Pastel_1_prev.png
+│      │  │  │  │      Pen.myb.json
+│      │  │  │  │      PenBrush.myb.json
+│      │  │  │  │      PenBrush_prev.png
+│      │  │  │  │      Pen_prev.png
+│      │  │  │  │      Round.myb.json
+│      │  │  │  │      Round_Bl.myb.json
+│      │  │  │  │      Round_Bl_prev.png
+│      │  │  │  │      Round_prev.png
+│      │  │  │  │      RS_blendOP.myb.json
+│      │  │  │  │      RS_blendOP_prev.png
+│      │  │  │  │      Sketch_1.myb.json
+│      │  │  │  │      Sketch_1_prev.png
+│      │  │  │  │      Smear.myb.json
+│      │  │  │  │      Smear_prev.png
+│      │  │  │  │      Soft_Eraser.myb.json
+│      │  │  │  │      Soft_Eraser_prev.png
+│      │  │  │  │      Thin_Pen.myb.json
+│      │  │  │  │      Thin_Pen_prev.png
+│      │  │  │  │      Wet_Direction.myb.json
+│      │  │  │  │      Wet_Direction_prev.png
+│      │  │  │  │      wet_round.myb.json
+│      │  │  │  │      wet_round_prev.png
+│      │  │  │  │      
+│      │  │  │  └─tanda
+│      │  │  │          acrylic-03-only-water.myb.json
+│      │  │  │          acrylic-03-only-water_prev.png
+│      │  │  │          acrylic-03-paint.myb.json
+│      │  │  │          acrylic-03-paint_prev.png
+│      │  │  │          acrylic-03-with-water.myb.json
+│      │  │  │          acrylic-03-with-water_prev.png
+│      │  │  │          acrylic-04-only-water.myb.json
+│      │  │  │          acrylic-04-only-water_prev.png
+│      │  │  │          acrylic-04-paint.myb.json
+│      │  │  │          acrylic-04-paint_prev.png
+│      │  │  │          acrylic-04-with-water.myb.json
+│      │  │  │          acrylic-04-with-water_prev.png
+│      │  │  │          acrylic-05-only-water.myb.json
+│      │  │  │          acrylic-05-only-water_prev.png
+│      │  │  │          acrylic-05-paint.myb.json
+│      │  │  │          acrylic-05-paint_prev.png
+│      │  │  │          acrylic-05-with-water.myb.json
+│      │  │  │          acrylic-05-with-water_prev.png
+│      │  │  │          charcoal-01.myb.json
+│      │  │  │          charcoal-01_prev.png
+│      │  │  │          charcoal-03.myb.json
+│      │  │  │          charcoal-03_prev.png
+│      │  │  │          charcoal-04.myb.json
+│      │  │  │          charcoal-04_prev.png
+│      │  │  │          charcoal-blur1.myb.json
+│      │  │  │          charcoal-blur1_prev.png
+│      │  │  │          marker-01.myb.json
+│      │  │  │          marker-01_prev.png
+│      │  │  │          marker-05.myb.json
+│      │  │  │          marker-05_prev.png
+│      │  │  │          oil-01-clean.myb.json
+│      │  │  │          oil-01-clean_prev.png
+│      │  │  │          oil-01-paint.myb.json
+│      │  │  │          oil-01-paint_prev.png
+│      │  │  │          oil-03-clean.myb.json
+│      │  │  │          oil-03-clean_prev.png
+│      │  │  │          oil-03-paint.myb.json
+│      │  │  │          oil-03-paint_prev.png
+│      │  │  │          oil-06-clean.myb.json
+│      │  │  │          oil-06-clean_prev.png
+│      │  │  │          oil-06-paint.myb.json
+│      │  │  │          oil-06-paint_prev.png
+│      │  │  │          oil-mop.myb.json
+│      │  │  │          oil-mop_prev.png
+│      │  │  │          pencil-2b.myb.json
+│      │  │  │          pencil-2b_prev.png
+│      │  │  │          pencil-8b.myb.json
+│      │  │  │          pencil-8b_prev.png
+│      │  │  │          splatter-02.myb.json
+│      │  │  │          splatter-02_prev.png
+│      │  │  │          splatter-04.myb.json
+│      │  │  │          splatter-04_prev.png
+│      │  │  │          texture-03.myb.json
+│      │  │  │          texture-03_prev.png
+│      │  │  │          texture-06.myb.json
+│      │  │  │          texture-06_prev.png
+│      │  │  │          texture-12.myb.json
+│      │  │  │          texture-12_prev.png
+│      │  │  │          water-01.myb.json
+│      │  │  │          water-01_prev.png
+│      │  │  │          water-02.myb.json
+│      │  │  │          water-02_prev.png
+│      │  │  │          water-05.myb.json
+│      │  │  │          water-05_prev.png
+│      │  │  │          water-06.myb.json
+│      │  │  │          water-06_prev.png
+│      │  │  │          watercolor-02-paint.myb.json
+│      │  │  │          watercolor-02-paint_prev.png
+│      │  │  │          watercolor-02-water.myb.json
+│      │  │  │          watercolor-02-water_prev.png
+│      │  │  │          
+│      │  │  ├─img
+│      │  │  │      no_image.svg
+│      │  │  │      
+│      │  │  └─json
+│      │  │          brushes_data.json
+│      │  │          
+│      │  ├─css
+│      │  │      painter_node_fonts.css
+│      │  │      painter_node_styles.css
+│      │  │      painter_node_user_fonts.css
+│      │  │      
+│      │  ├─fonts
+│      │  │      HarryFontYourssincerelylarry.ttf
+│      │  │      pricedown.otf
+│      │  │      put files fonts here
+│      │  │      
+│      │  ├─js
+│      │  │      painter_node.js
+│      │  │      
+│      │  ├─lib
+│      │  │      brushes.js
+│      │  │      dialogs.js
+│      │  │      fabric.js
+│      │  │      fontfaceobserver.js
+│      │  │      helpers.js
+│      │  │      manager_mypaint.js
+│      │  │      mybrush.js
+│      │  │      
+│      │  ├─settings_nodes
+│      │  │      Stores painter nodes settings.txt
+│      │  │      
+│      │  └─__pycache__
+│      │          painter_node.cpython-310.pyc
+│      │          
+│      ├─PoseNode
+│      │  │  pose_example.jpg
+│      │  │  pose_node.py
+│      │  │  README.md
+│      │  │  workflow.json
+│      │  │  
+│      │  ├─css
+│      │  │      pose_node_styles.css
+│      │  │      
+│      │  ├─js
+│      │  │      pose_node.js
+│      │  │      
+│      │  ├─lib
+│      │  │      fabric.js
+│      │  │      
+│      │  └─__pycache__
+│      │          pose_node.cpython-310.pyc
+│      │          
+│      ├─web_alekpet_nodes
+│      │  │  argos_tranlsate_node.js
+│      │  │  deep_translator_node.js
+│      │  │  extras_node.js
+│      │  │  extras_preview_image_size.js
+│      │  │  extras_preview_media.js
+│      │  │  extras_speech_and_recognition.js
+│      │  │  google_translate_node.js
+│      │  │  ide_node.js
+│      │  │  painter_node.js
+│      │  │  pose_node.js
+│      │  │  utils.js
+│      │  │  
+│      │  ├─assets
+│      │  │  └─painternode
+│      │  │      ├─brushes
+│      │  │      │  │  b000.myb.json
+│      │  │      │  │  b000_prev.png
+│      │  │      │  │  brush.myb.json
+│      │  │      │  │  brush_prev.png
+│      │  │      │  │  calligraphy.myb.json
+│      │  │      │  │  calligraphy_prev.png
+│      │  │      │  │  charcoal.myb.json
+│      │  │      │  │  charcoal_prev.png
+│      │  │      │  │  coarse_bulk_1.myb.json
+│      │  │      │  │  coarse_bulk_1_prev.png
+│      │  │      │  │  eraser.myb.json
+│      │  │      │  │  Eraser_prev.png
+│      │  │      │  │  fur.myb.json
+│      │  │      │  │  fur_prev.png
+│      │  │      │  │  glow.myb.json
+│      │  │      │  │  glow_prev.png
+│      │  │      │  │  impressionism.myb.json
+│      │  │      │  │  impressionism_prev.png
+│      │  │      │  │  leaves.myb.json
+│      │  │      │  │  leaves_prev.png
+│      │  │      │  │  maobi.myb.json
+│      │  │      │  │  maobi_prev.png
+│      │  │      │  │  pen.myb.json
+│      │  │      │  │  pencil.myb.json
+│      │  │      │  │  pencil_prev.png
+│      │  │      │  │  pen_prev.png
+│      │  │      │  │  sewing.myb.json
+│      │  │      │  │  sewing_prev.png
+│      │  │      │  │  short_grass.myb.json
+│      │  │      │  │  short_grass_prev.png
+│      │  │      │  │  texture_03.myb.json
+│      │  │      │  │  texture_03_prev.png
+│      │  │      │  │  texture_06.myb.json
+│      │  │      │  │  texture_06_prev.png
+│      │  │      │  │  watercolor.myb.json
+│      │  │      │  │  watercolor_prev.png
+│      │  │      │  │  
+│      │  │      │  ├─classic
+│      │  │      │  │      blend+paint.myb.json
+│      │  │      │  │      blend+paint_prev.png
+│      │  │      │  │      blending_knife.myb.json
+│      │  │      │  │      blending_knife_prev.png
+│      │  │      │  │      blur.myb.json
+│      │  │      │  │      blur_prev.png
+│      │  │      │  │      brush.myb.json
+│      │  │      │  │      brush_prev.png
+│      │  │      │  │      bulk.myb.json
+│      │  │      │  │      bulk_prev.png
+│      │  │      │  │      calligraphy.myb.json
+│      │  │      │  │      calligraphy_prev.png
+│      │  │      │  │      charcoal.myb.json
+│      │  │      │  │      charcoal_prev.png
+│      │  │      │  │      coarse_bulk_1.myb.json
+│      │  │      │  │      coarse_bulk_1_prev.png
+│      │  │      │  │      coarse_bulk_2.myb.json
+│      │  │      │  │      coarse_bulk_2_prev.png
+│      │  │      │  │      coarse_bulk_3.myb.json
+│      │  │      │  │      coarse_bulk_3_prev.png
+│      │  │      │  │      dry_brush.myb.json
+│      │  │      │  │      dry_brush_prev.png
+│      │  │      │  │      impressionism.myb.json
+│      │  │      │  │      impressionism_prev.png
+│      │  │      │  │      imp_blending.myb.json
+│      │  │      │  │      imp_blending_prev.png
+│      │  │      │  │      imp_details.myb.json
+│      │  │      │  │      imp_details_prev.png
+│      │  │      │  │      ink_blot.myb.json
+│      │  │      │  │      ink_blot_prev.png
+│      │  │      │  │      ink_eraser.myb.json
+│      │  │      │  │      ink_eraser_prev.png
+│      │  │      │  │      kabura.myb.json
+│      │  │      │  │      kabura_prev.png
+│      │  │      │  │      knife.myb.json
+│      │  │      │  │      knife_prev.png
+│      │  │      │  │      long_grass.myb.json
+│      │  │      │  │      long_grass_prev.png
+│      │  │      │  │      marker_fat.myb.json
+│      │  │      │  │      marker_fat_prev.png
+│      │  │      │  │      marker_small.myb.json
+│      │  │      │  │      marker_small_prev.png
+│      │  │      │  │      modelling.myb.json
+│      │  │      │  │      modelling2.myb.json
+│      │  │      │  │      modelling2_prev.png
+│      │  │      │  │      modelling_prev.png
+│      │  │      │  │      pen.myb.json
+│      │  │      │  │      pencil.myb.json
+│      │  │      │  │      pencil_prev.png
+│      │  │      │  │      pen_prev.png
+│      │  │      │  │      pointy_ink.myb.json
+│      │  │      │  │      pointy_ink_prev.png
+│      │  │      │  │      puantilism.myb.json
+│      │  │      │  │      puantilism2.myb.json
+│      │  │      │  │      puantilism2_prev.png
+│      │  │      │  │      puantilism_prev.png
+│      │  │      │  │      rounded.myb.json
+│      │  │      │  │      rounded_prev.png
+│      │  │      │  │      short_grass.myb.json
+│      │  │      │  │      short_grass_prev.png
+│      │  │      │  │      slow_ink.myb.json
+│      │  │      │  │      slow_ink_prev.png
+│      │  │      │  │      smudge+paint.myb.json
+│      │  │      │  │      smudge+paint_prev.png
+│      │  │      │  │      smudge.myb.json
+│      │  │      │  │      smudge_prev.png
+│      │  │      │  │      textured_ink.myb.json
+│      │  │      │  │      textured_ink_prev.png
+│      │  │      │  │      wet_knife.myb.json
+│      │  │      │  │      wet_knife_prev.png
+│      │  │      │  │      
+│      │  │      │  ├─C_D
+│      │  │      │  │      04_pen.myb.json
+│      │  │      │  │      04_pen_prev.png
+│      │  │      │  │      08_pen.myb.json
+│      │  │      │  │      08_pen_prev.png
+│      │  │      │  │      Big_BG.myb.json
+│      │  │      │  │      Big_BG_prev.png
+│      │  │      │  │      Blender_Marker.myb.json
+│      │  │      │  │      Blender_Marker_prev.png
+│      │  │      │  │      Dark_Marker.myb.json
+│      │  │      │  │      Dark_Marker_prev.png
+│      │  │      │  │      Draw_1.myb.json
+│      │  │      │  │      Draw_1_prev.png
+│      │  │      │  │      Draw_2.myb.json
+│      │  │      │  │      Draw_2_prev.png
+│      │  │      │  │      Eraser.myb.json
+│      │  │      │  │      Eraser_prev.png
+│      │  │      │  │      InkBrush_and_eraser.myb.json
+│      │  │      │  │      InkBrush_and_eraser_prev.png
+│      │  │      │  │      Light_Marker.myb.json
+│      │  │      │  │      Light_Marker_prev.png
+│      │  │      │  │      Medium_Marker.myb.json
+│      │  │      │  │      Medium_Marker_prev.png
+│      │  │      │  │      Penbrush.myb.json
+│      │  │      │  │      Penbrush_prev.png
+│      │  │      │  │      Permanent_Black.myb.json
+│      │  │      │  │      Permanent_Black_prev.png
+│      │  │      │  │      Text_Marker.myb.json
+│      │  │      │  │      Text_Marker_prev.png
+│      │  │      │  │      Wide_Big.myb.json
+│      │  │      │  │      Wide_Big_prev.png
+│      │  │      │  │      Wide_small.myb.json
+│      │  │      │  │      Wide_small_prev.png
+│      │  │      │  │      
+│      │  │      │  ├─deevad4
+│      │  │      │  │      2B.myb.json
+│      │  │      │  │      2B_prev.png
+│      │  │      │  │      4H.myb.json
+│      │  │      │  │      4H_prev.png
+│      │  │      │  │      airbrush.myb.json
+│      │  │      │  │      airbrush2.myb.json
+│      │  │      │  │      airbrush2_prev.png
+│      │  │      │  │      airbrush_prev.png
+│      │  │      │  │      artpen.myb.json
+│      │  │      │  │      artpen_prev.png
+│      │  │      │  │      ballpen.myb.json
+│      │  │      │  │      ballpen_prev.png
+│      │  │      │  │      blending.myb.json
+│      │  │      │  │      blending2.myb.json
+│      │  │      │  │      blending2_prev.png
+│      │  │      │  │      blending3.myb.json
+│      │  │      │  │      blending3_prev.png
+│      │  │      │  │      blending_prev.png
+│      │  │      │  │      brush.myb.json
+│      │  │      │  │      brush_prev.png
+│      │  │      │  │      chalk.myb.json
+│      │  │      │  │      chalk_prev.png
+│      │  │      │  │      charcoal.myb.json
+│      │  │      │  │      charcoal_prev.png
+│      │  │      │  │      detail1.myb.json
+│      │  │      │  │      detail1_prev.png
+│      │  │      │  │      detail2.myb.json
+│      │  │      │  │      detail2_prev.png
+│      │  │      │  │      detail3.myb.json
+│      │  │      │  │      detail3_prev.png
+│      │  │      │  │      detail4.myb.json
+│      │  │      │  │      detail4_prev.png
+│      │  │      │  │      digital.myb.json
+│      │  │      │  │      digital_prev.png
+│      │  │      │  │      fill.myb.json
+│      │  │      │  │      fill_prev.png
+│      │  │      │  │      flat.myb.json
+│      │  │      │  │      flat_prev.png
+│      │  │      │  │      gpen.myb.json
+│      │  │      │  │      gpen_prev.png
+│      │  │      │  │      hard.myb.json
+│      │  │      │  │      hard_prev.png
+│      │  │      │  │      kneaded.myb.json
+│      │  │      │  │      kneaded2.myb.json
+│      │  │      │  │      kneaded2_prev.png
+│      │  │      │  │      kneaded_prev.png
+│      │  │      │  │      knife.myb.json
+│      │  │      │  │      knife2.myb.json
+│      │  │      │  │      knife2_prev.png
+│      │  │      │  │      knife_prev.png
+│      │  │      │  │      liner.myb.json
+│      │  │      │  │      liner_prev.png
+│      │  │      │  │      marker.myb.json
+│      │  │      │  │      marker_prev.png
+│      │  │      │  │      mixbrush.myb.json
+│      │  │      │  │      mixbrush_prev.png
+│      │  │      │  │      mop.myb.json
+│      │  │      │  │      mop_prev.png
+│      │  │      │  │      pastel.myb.json
+│      │  │      │  │      pastel_prev.png
+│      │  │      │  │      pen.myb.json
+│      │  │      │  │      pen_prev.png
+│      │  │      │  │      rigger.myb.json
+│      │  │      │  │      rigger2.myb.json
+│      │  │      │  │      rigger2_prev.png
+│      │  │      │  │      rigger_prev.png
+│      │  │      │  │      sketch.myb.json
+│      │  │      │  │      sketch_prev.png
+│      │  │      │  │      sponge.myb.json
+│      │  │      │  │      sponge_prev.png
+│      │  │      │  │      spray.myb.json
+│      │  │      │  │      spray2.myb.json
+│      │  │      │  │      spray2_prev.png
+│      │  │      │  │      spray3.myb.json
+│      │  │      │  │      spray3_prev.png
+│      │  │      │  │      spray_prev.png
+│      │  │      │  │      stick.myb.json
+│      │  │      │  │      stick_prev.png
+│      │  │      │  │      technical.myb.json
+│      │  │      │  │      technical_prev.png
+│      │  │      │  │      water1.myb.json
+│      │  │      │  │      water1_prev.png
+│      │  │      │  │      water2.myb.json
+│      │  │      │  │      water2_prev.png
+│      │  │      │  │      water3.myb.json
+│      │  │      │  │      water3_prev.png
+│      │  │      │  │      
+│      │  │      │  ├─experimental
+│      │  │      │  │      1pixel.myb.json
+│      │  │      │  │      1pixel_prev.png
+│      │  │      │  │      basic.myb.json
+│      │  │      │  │      basic_prev.png
+│      │  │      │  │      bubble.myb.json
+│      │  │      │  │      bubble_prev.png
+│      │  │      │  │      DNA_brush.myb.json
+│      │  │      │  │      DNA_brush_prev.png
+│      │  │      │  │      fur.myb.json
+│      │  │      │  │      fur_prev.png
+│      │  │      │  │      glow.myb.json
+│      │  │      │  │      glow_prev.png
+│      │  │      │  │      hard_blot.myb.json
+│      │  │      │  │      hard_blot_prev.png
+│      │  │      │  │      hard_sting.myb.json
+│      │  │      │  │      hard_sting_prev.png
+│      │  │      │  │      irregular_ink.myb.json
+│      │  │      │  │      irregular_ink_prev.png
+│      │  │      │  │      leaves.myb.json
+│      │  │      │  │      leaves_prev.png
+│      │  │      │  │      particules_3.myb.json
+│      │  │      │  │      particules_3_prev.png
+│      │  │      │  │      particules_eraser.myb.json
+│      │  │      │  │      particules_eraser_prev.png
+│      │  │      │  │      pick_and_drag.myb.json
+│      │  │      │  │      pick_and_drag_prev.png
+│      │  │      │  │      pixelblocking.myb.json
+│      │  │      │  │      pixelblocking_prev.png
+│      │  │      │  │      pixel_hardink.myb.json
+│      │  │      │  │      pixel_hardink_prev.png
+│      │  │      │  │      sewing.myb.json
+│      │  │      │  │      sewing_prev.png
+│      │  │      │  │      small_blot.myb.json
+│      │  │      │  │      small_blot_prev.png
+│      │  │      │  │      soft.myb.json
+│      │  │      │  │      soft_irregular.myb.json
+│      │  │      │  │      soft_irregular_prev.png
+│      │  │      │  │      soft_prev.png
+│      │  │      │  │      spaced-blot.myb.json
+│      │  │      │  │      spaced-blot_prev.png
+│      │  │      │  │      speed_blot.myb.json
+│      │  │      │  │      speed_blot_prev.png
+│      │  │      │  │      subtle_pencil.myb.json
+│      │  │      │  │      subtle_pencil_prev.png
+│      │  │      │  │      track.myb.json
+│      │  │      │  │      track_prev.png
+│      │  │      │  │      
+│      │  │      │  ├─kaerhon_v1
+│      │  │      │  │      airbruch_press_a.myb.json
+│      │  │      │  │      airbruch_press_a_prev.png
+│      │  │      │  │      Airbrush_a.myb.json
+│      │  │      │  │      Airbrush_a_prev.png
+│      │  │      │  │      airsmudgeultimate_sk.myb.json
+│      │  │      │  │      airsmudgeultimate_sk_prev.png
+│      │  │      │  │      airsmudge_a.myb.json
+│      │  │      │  │      airsmudge_a_prev.png
+│      │  │      │  │      classicroundblock_static_c.myb.json
+│      │  │      │  │      classicroundblock_static_c_prev.png
+│      │  │      │  │      classic_sk.myb.json
+│      │  │      │  │      classic_sk_prev.png
+│      │  │      │  │      Dirty_Transparent_sk.myb.json
+│      │  │      │  │      Dirty_Transparent_sk_prev.png
+│      │  │      │  │      extreme_round_l.myb.json
+│      │  │      │  │      extreme_round_l_prev.png
+│      │  │      │  │      fill_c.myb.json
+│      │  │      │  │      fill_c_prev.png
+│      │  │      │  │      flat_bar_l.myb.json
+│      │  │      │  │      flat_bar_l_prev.png
+│      │  │      │  │      ink-slowline_s.myb.json
+│      │  │      │  │      ink-slowline_s_prev.png
+│      │  │      │  │      inkster_l.myb.json
+│      │  │      │  │      inkster_l_prev.png
+│      │  │      │  │      ink_slow_s.myb.json
+│      │  │      │  │      ink_slow_s_prev.png
+│      │  │      │  │      paint_barrr_sm.myb.json
+│      │  │      │  │      paint_barrr_sm_prev.png
+│      │  │      │  │      paint_radius_2_sm.myb.json
+│      │  │      │  │      paint_radius_2_sm_prev.png
+│      │  │      │  │      paint_sm.myb.json
+│      │  │      │  │      paint_sm_prev.png
+│      │  │      │  │      Sketcher2_sk.myb.json
+│      │  │      │  │      Sketcher2_sk_prev.png
+│      │  │      │  │      Smear_sm.myb.json
+│      │  │      │  │      Smear_sm_prev.png
+│      │  │      │  │      smudge_ink(0.7)_sm.myb.json
+│      │  │      │  │      smudge_ink(0.7)_sm_prev.png
+│      │  │      │  │      wet_paint_sm.myb.json
+│      │  │      │  │      wet_paint_sm_prev.png
+│      │  │      │  │      
+│      │  │      │  ├─ramon
+│      │  │      │  │      100%_Opaque.myb.json
+│      │  │      │  │      100%_Opaque_prev.png
+│      │  │      │  │      2B_pencil.myb.json
+│      │  │      │  │      2B_pencil_prev.png
+│      │  │      │  │      B-pencil.myb.json
+│      │  │      │  │      B-pencil_prev.png
+│      │  │      │  │      Beamlight.myb.json
+│      │  │      │  │      Beamlight_prev.png
+│      │  │      │  │      BigAirbrush.myb.json
+│      │  │      │  │      BigAirbrush_prev.png
+│      │  │      │  │      Blur_Fast.myb.json
+│      │  │      │  │      Blur_Fast_prev.png
+│      │  │      │  │      Classic_Paint.myb.json
+│      │  │      │  │      Classic_Paint_prev.png
+│      │  │      │  │      Clouds.myb.json
+│      │  │      │  │      Clouds_prev.png
+│      │  │      │  │      Delayed_.myb.json
+│      │  │      │  │      Delayed__prev.png
+│      │  │      │  │      Dirty_Noise.myb.json
+│      │  │      │  │      Dirty_Noise_prev.png
+│      │  │      │  │      Glow_Airbrush.myb.json
+│      │  │      │  │      Glow_Airbrush_prev.png
+│      │  │      │  │      Grain.myb.json
+│      │  │      │  │      Grain_prev.png
+│      │  │      │  │      Hard_Eraser.myb.json
+│      │  │      │  │      Hard_Eraser_prev.png
+│      │  │      │  │      Knife.myb.json
+│      │  │      │  │      Knife_prev.png
+│      │  │      │  │      Marker.myb.json
+│      │  │      │  │      Marker_prev.png
+│      │  │      │  │      P.myb.json
+│      │  │      │  │      P._Shade.myb.json
+│      │  │      │  │      P._Shade_prev.png
+│      │  │      │  │      Pastel_1.myb.json
+│      │  │      │  │      Pastel_1_prev.png
+│      │  │      │  │      Pen.myb.json
+│      │  │      │  │      PenBrush.myb.json
+│      │  │      │  │      PenBrush_prev.png
+│      │  │      │  │      Pen_prev.png
+│      │  │      │  │      Round.myb.json
+│      │  │      │  │      Round_Bl.myb.json
+│      │  │      │  │      Round_Bl_prev.png
+│      │  │      │  │      Round_prev.png
+│      │  │      │  │      RS_blendOP.myb.json
+│      │  │      │  │      RS_blendOP_prev.png
+│      │  │      │  │      Sketch_1.myb.json
+│      │  │      │  │      Sketch_1_prev.png
+│      │  │      │  │      Smear.myb.json
+│      │  │      │  │      Smear_prev.png
+│      │  │      │  │      Soft_Eraser.myb.json
+│      │  │      │  │      Soft_Eraser_prev.png
+│      │  │      │  │      Thin_Pen.myb.json
+│      │  │      │  │      Thin_Pen_prev.png
+│      │  │      │  │      Wet_Direction.myb.json
+│      │  │      │  │      Wet_Direction_prev.png
+│      │  │      │  │      wet_round.myb.json
+│      │  │      │  │      wet_round_prev.png
+│      │  │      │  │      
+│      │  │      │  └─tanda
+│      │  │      │          acrylic-03-only-water.myb.json
+│      │  │      │          acrylic-03-only-water_prev.png
+│      │  │      │          acrylic-03-paint.myb.json
+│      │  │      │          acrylic-03-paint_prev.png
+│      │  │      │          acrylic-03-with-water.myb.json
+│      │  │      │          acrylic-03-with-water_prev.png
+│      │  │      │          acrylic-04-only-water.myb.json
+│      │  │      │          acrylic-04-only-water_prev.png
+│      │  │      │          acrylic-04-paint.myb.json
+│      │  │      │          acrylic-04-paint_prev.png
+│      │  │      │          acrylic-04-with-water.myb.json
+│      │  │      │          acrylic-04-with-water_prev.png
+│      │  │      │          acrylic-05-only-water.myb.json
+│      │  │      │          acrylic-05-only-water_prev.png
+│      │  │      │          acrylic-05-paint.myb.json
+│      │  │      │          acrylic-05-paint_prev.png
+│      │  │      │          acrylic-05-with-water.myb.json
+│      │  │      │          acrylic-05-with-water_prev.png
+│      │  │      │          charcoal-01.myb.json
+│      │  │      │          charcoal-01_prev.png
+│      │  │      │          charcoal-03.myb.json
+│      │  │      │          charcoal-03_prev.png
+│      │  │      │          charcoal-04.myb.json
+│      │  │      │          charcoal-04_prev.png
+│      │  │      │          charcoal-blur1.myb.json
+│      │  │      │          charcoal-blur1_prev.png
+│      │  │      │          marker-01.myb.json
+│      │  │      │          marker-01_prev.png
+│      │  │      │          marker-05.myb.json
+│      │  │      │          marker-05_prev.png
+│      │  │      │          oil-01-clean.myb.json
+│      │  │      │          oil-01-clean_prev.png
+│      │  │      │          oil-01-paint.myb.json
+│      │  │      │          oil-01-paint_prev.png
+│      │  │      │          oil-03-clean.myb.json
+│      │  │      │          oil-03-clean_prev.png
+│      │  │      │          oil-03-paint.myb.json
+│      │  │      │          oil-03-paint_prev.png
+│      │  │      │          oil-06-clean.myb.json
+│      │  │      │          oil-06-clean_prev.png
+│      │  │      │          oil-06-paint.myb.json
+│      │  │      │          oil-06-paint_prev.png
+│      │  │      │          oil-mop.myb.json
+│      │  │      │          oil-mop_prev.png
+│      │  │      │          pencil-2b.myb.json
+│      │  │      │          pencil-2b_prev.png
+│      │  │      │          pencil-8b.myb.json
+│      │  │      │          pencil-8b_prev.png
+│      │  │      │          splatter-02.myb.json
+│      │  │      │          splatter-02_prev.png
+│      │  │      │          splatter-04.myb.json
+│      │  │      │          splatter-04_prev.png
+│      │  │      │          texture-03.myb.json
+│      │  │      │          texture-03_prev.png
+│      │  │      │          texture-06.myb.json
+│      │  │      │          texture-06_prev.png
+│      │  │      │          texture-12.myb.json
+│      │  │      │          texture-12_prev.png
+│      │  │      │          water-01.myb.json
+│      │  │      │          water-01_prev.png
+│      │  │      │          water-02.myb.json
+│      │  │      │          water-02_prev.png
+│      │  │      │          water-05.myb.json
+│      │  │      │          water-05_prev.png
+│      │  │      │          water-06.myb.json
+│      │  │      │          water-06_prev.png
+│      │  │      │          watercolor-02-paint.myb.json
+│      │  │      │          watercolor-02-paint_prev.png
+│      │  │      │          watercolor-02-water.myb.json
+│      │  │      │          watercolor-02-water_prev.png
+│      │  │      │          
+│      │  │      ├─img
+│      │  │      │      no_image.svg
+│      │  │      │      
+│      │  │      └─json
+│      │  │              brushes_data.json
+│      │  │              
+│      │  ├─css
+│      │  │  ├─extrasnode
+│      │  │  │      extras_node_speech_recognition_style.css
+│      │  │  │      extras_node_styles.css
+│      │  │  │      
+│      │  │  ├─painternode
+│      │  │  │      painter_node_fonts.css
+│      │  │  │      painter_node_styles.css
+│      │  │  │      painter_node_user_fonts.css
+│      │  │  │      
+│      │  │  └─posenode
+│      │  │          pose_node_styles.css
+│      │  │          
+│      │  ├─fonts
+│      │  │  └─painternode
+│      │  │          HarryFontYourssincerelylarry.ttf
+│      │  │          pricedown.otf
+│      │  │          put files fonts here
+│      │  │          
+│      │  └─lib
+│      │      ├─extrasnode
+│      │      │      extras_node_widgets.js
+│      │      │      extras_speech_and_recognation_dialog.js
+│      │      │      extras_speech_and_recognation_widget.js
+│      │      │      
+│      │      ├─idenode
+│      │      │  └─ace-builds
+│      │      │      └─src-min-noconflict
+│      │      │          │  ace.js
+│      │      │          │  ext-beautify.js
+│      │      │          │  ext-code_lens.js
+│      │      │          │  ext-command_bar.js
+│      │      │          │  ext-elastic_tabstops_lite.js
+│      │      │          │  ext-emmet.js
+│      │      │          │  ext-error_marker.js
+│      │      │          │  ext-hardwrap.js
+│      │      │          │  ext-inline_autocomplete.js
+│      │      │          │  ext-keybinding_menu.js
+│      │      │          │  ext-language_tools.js
+│      │      │          │  ext-linking.js
+│      │      │          │  ext-modelist.js
+│      │      │          │  ext-options.js
+│      │      │          │  ext-prompt.js
+│      │      │          │  ext-rtl.js
+│      │      │          │  ext-searchbox.js
+│      │      │          │  ext-settings_menu.js
+│      │      │          │  ext-simple_tokenizer.js
+│      │      │          │  ext-spellcheck.js
+│      │      │          │  ext-split.js
+│      │      │          │  ext-static_highlight.js
+│      │      │          │  ext-statusbar.js
+│      │      │          │  ext-textarea.js
+│      │      │          │  ext-themelist.js
+│      │      │          │  ext-whitespace.js
+│      │      │          │  keybinding-emacs.js
+│      │      │          │  keybinding-sublime.js
+│      │      │          │  keybinding-vim.js
+│      │      │          │  keybinding-vscode.js
+│      │      │          │  mode-javascript.js
+│      │      │          │  mode-python.js
+│      │      │          │  theme-ambiance.js
+│      │      │          │  theme-chaos.js
+│      │      │          │  theme-chrome.js
+│      │      │          │  theme-cloud9_day.js
+│      │      │          │  theme-cloud9_night.js
+│      │      │          │  theme-cloud9_night_low_color.js
+│      │      │          │  theme-clouds.js
+│      │      │          │  theme-clouds_midnight.js
+│      │      │          │  theme-cloud_editor.js
+│      │      │          │  theme-cloud_editor_dark.js
+│      │      │          │  theme-cobalt.js
+│      │      │          │  theme-crimson_editor.js
+│      │      │          │  theme-dawn.js
+│      │      │          │  theme-dracula.js
+│      │      │          │  theme-dreamweaver.js
+│      │      │          │  theme-eclipse.js
+│      │      │          │  theme-github.js
+│      │      │          │  theme-github_dark.js
+│      │      │          │  theme-github_light_default.js
+│      │      │          │  theme-gob.js
+│      │      │          │  theme-gruvbox.js
+│      │      │          │  theme-gruvbox_dark_hard.js
+│      │      │          │  theme-gruvbox_light_hard.js
+│      │      │          │  theme-idle_fingers.js
+│      │      │          │  theme-iplastic.js
+│      │      │          │  theme-katzenmilch.js
+│      │      │          │  theme-kr_theme.js
+│      │      │          │  theme-kuroir.js
+│      │      │          │  theme-merbivore.js
+│      │      │          │  theme-merbivore_soft.js
+│      │      │          │  theme-monokai.js
+│      │      │          │  theme-mono_industrial.js
+│      │      │          │  theme-nord_dark.js
+│      │      │          │  theme-one_dark.js
+│      │      │          │  theme-pastel_on_dark.js
+│      │      │          │  theme-solarized_dark.js
+│      │      │          │  theme-solarized_light.js
+│      │      │          │  theme-sqlserver.js
+│      │      │          │  theme-terminal.js
+│      │      │          │  theme-textmate.js
+│      │      │          │  theme-tomorrow.js
+│      │      │          │  theme-tomorrow_night.js
+│      │      │          │  theme-tomorrow_night_blue.js
+│      │      │          │  theme-tomorrow_night_bright.js
+│      │      │          │  theme-tomorrow_night_eighties.js
+│      │      │          │  theme-twilight.js
+│      │      │          │  theme-vibrant_ink.js
+│      │      │          │  theme-xcode.js
+│      │      │          │  worker-javascript.js
+│      │      │          │  
+│      │      │          └─snippets
+│      │      │                  javascript.js
+│      │      │                  python.js
+│      │      │                  
+│      │      ├─painternode
+│      │      │      brushes.js
+│      │      │      dialogs.js
+│      │      │      fabric.js
+│      │      │      fontfaceobserver.js
+│      │      │      helpers.js
+│      │      │      manager_mypaint.js
+│      │      │      mybrush.js
+│      │      │      
+│      │      └─posenode
+│      │              fabric.js
+│      │              
+│      └─__pycache__
+│              __init__.cpython-310.pyc
+│              
+├─input
+│  └─3d
+├─models
+│  ├─checkpoints
+│  │      v1-5-pruned-emaonly.safetensors
+│  │      
+│  ├─clip
+│  ├─controlnet
+│  ├─loras
+│  ├─unet
+│  ├─upscale_models
+│  └─vae
+└─output
+        ComfyUI_00001_.png
+        ComfyUI_00002_.png
+        ComfyUI_00003_.png
+        ComfyUI_00004_.png
+        ComfyUI_00005_.png
+        ComfyUI_00006_.png
+        ComfyUI_00007_.png
+        ComfyUI_00008_.png
+        ComfyUI_00009_.png
+        ComfyUI_00010_.png
+        ComfyUI_00011_.png
+        ComfyUI_00012_.png
+        ComfyUI_00013_.png
+        ComfyUI_00014_.png
+        
